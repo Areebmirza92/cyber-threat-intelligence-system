@@ -1,0 +1,815 @@
+{
+  "trained_at": "2026-12-07T13:16:17Z",
+  "dataset_file": "Cybersecurity_Dataset (1).csv",
+  "eda_summary": {
+    "total_rows": 1100,
+    "total_columns": 15,
+    "missing_values": {
+      "Threat Category": 0,
+      "IOCs (Indicators of Compromise)": 0,
+      "Threat Actor": 0,
+      "Attack Vector": 0,
+      "Geographical Location": 0,
+      "Sentiment in Forums": 0,
+      "Severity Score": 0,
+      "Predicted Threat Category": 0,
+      "Suggested Defense Mechanism": 0,
+      "Risk Level Prediction": 0,
+      "Cleaned Threat Description": 0,
+      "Keyword Extraction": 0,
+      "Named Entities (NER)": 0,
+      "Topic Modeling Labels": 0,
+      "Word Count": 0
+    },
+    "threat_category_counts": {
+      "Phishing": 296,
+      "Malware": 294,
+      "Ransomware": 256,
+      "DDoS": 254
+    },
+    "defense_mechanism_counts": {
+      "Increase Web Security": 292,
+      "Patch Vulnerability": 278,
+      "Quarantine": 277,
+      "Monitor for Phishing": 253
+    },
+    "attack_vector_counts": {
+      "Email": 388,
+      "Web": 363,
+      "Network": 349
+    },
+    "threat_actor_counts": {
+      "APT-28": 288,
+      "Lazarus Group": 283,
+      "Unknown": 277,
+      "Anonymous": 252
+    },
+    "geo_counts": {
+      "Global": 235,
+      "Germany": 223,
+      "USA": 222,
+      "Russia": 211,
+      "North Korea": 209
+    },
+    "top_iocs": [
+      {
+        "ioc": "123.456.78.9",
+        "count": 224
+      },
+      {
+        "ioc": "192.168.1.1",
+        "count": 224
+      },
+      {
+        "ioc": "malicious.com",
+        "count": 224
+      },
+      {
+        "ioc": "malicious.net",
+        "count": 223
+      },
+      {
+        "ioc": "spam.exe",
+        "count": 223
+      },
+      {
+        "ioc": "10.0.0.2",
+        "count": 222
+      },
+      {
+        "ioc": "infected.exe",
+        "count": 222
+      },
+      {
+        "ioc": "malwarehash123",
+        "count": 207
+      },
+      {
+        "ioc": "trojan.com",
+        "count": 207
+      }
+    ],
+    "top_keywords": [
+      {
+        "keyword": "phishing",
+        "count": 452
+      },
+      {
+        "keyword": "email",
+        "count": 445
+      },
+      {
+        "keyword": "corporate",
+        "count": 247
+      },
+      {
+        "keyword": "scam",
+        "count": 247
+      },
+      {
+        "keyword": "malware",
+        "count": 240
+      },
+      {
+        "keyword": "attachment",
+        "count": 240
+      },
+      {
+        "keyword": "DDoS",
+        "count": 214
+      },
+      {
+        "keyword": "website",
+        "count": 214
+      },
+      {
+        "keyword": "attack",
+        "count": 214
+      },
+      {
+        "keyword": "link",
+        "count": 205
+      }
+    ],
+    "top_ner_entities": [
+      {
+        "entity": "Lazarus Group",
+        "count": 230
+      },
+      {
+        "entity": "Network Device",
+        "count": 230
+      },
+      {
+        "entity": "CompanyY",
+        "count": 228
+      },
+      {
+        "entity": "Malware",
+        "count": 228
+      },
+      {
+        "entity": "Unknown",
+        "count": 224
+      },
+      {
+        "entity": "Phishing Service",
+        "count": 224
+      },
+      {
+        "entity": "CompanyX",
+        "count": 216
+      },
+      {
+        "entity": "APT-28",
+        "count": 216
+      },
+      {
+        "entity": "Anonymous",
+        "count": 202
+      },
+      {
+        "entity": "Website",
+        "count": 202
+      }
+    ],
+    "numerical_summary": {
+      "Severity Score": {
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 2.99,
+        "std": 1.424
+      },
+      "Sentiment in Forums": {
+        "min": 0.5,
+        "max": 1.0,
+        "mean": 0.743,
+        "std": 0.146
+      },
+      "Word Count": {
+        "min": 10.0,
+        "max": 49.0,
+        "mean": 29.748,
+        "std": 11.372
+      },
+      "Risk Level Prediction": {
+        "min": 1.0,
+        "max": 5.0,
+        "mean": 2.904,
+        "std": 1.443
+      }
+    }
+  },
+  "baseline_metrics": {
+    "column_name": "Predicted Threat Category",
+    "accuracy": 0.2473,
+    "precision_weighted": 0.247,
+    "recall_weighted": 0.2473,
+    "f1_weighted": 0.2464,
+    "f1_macro": 0.2467,
+    "classification_report": {
+      "DDoS": {
+        "precision": 0.23282442748091603,
+        "recall": 0.24015748031496062,
+        "f1-score": 0.2364341085271318,
+        "support": 254.0
+      },
+      "Malware": {
+        "precision": 0.236,
+        "recall": 0.20068027210884354,
+        "f1-score": 0.21691176470588236,
+        "support": 294.0
+      },
+      "Phishing": {
+        "precision": 0.2689655172413793,
+        "recall": 0.2635135135135135,
+        "f1-score": 0.26621160409556316,
+        "support": 296.0
+      },
+      "Ransomware": {
+        "precision": 0.2483221476510067,
+        "recall": 0.2890625,
+        "f1-score": 0.26714801444043323,
+        "support": 256.0
+      },
+      "accuracy": 0.24727272727272728,
+      "macro avg": {
+        "precision": 0.2465280230933255,
+        "recall": 0.24835344148432942,
+        "f1-score": 0.24667637294225264,
+        "support": 1100.0
+      },
+      "weighted avg": {
+        "precision": 0.24700515225659878,
+        "recall": 0.24727272727272728,
+        "f1-score": 0.24637713536223496,
+        "support": 1100.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        61,
+        56,
+        72,
+        65
+      ],
+      [
+        73,
+        59,
+        70,
+        92
+      ],
+      [
+        74,
+        77,
+        78,
+        67
+      ],
+      [
+        54,
+        58,
+        70,
+        74
+      ]
+    ],
+    "labels": [
+      "DDoS",
+      "Malware",
+      "Phishing",
+      "Ransomware"
+    ]
+  },
+  "best_threat_model": "Random Forest",
+  "threat_category_models": {
+    "Logistic Regression": {
+      "accuracy": 0.2227,
+      "precision_weighted": 0.2187,
+      "recall_weighted": 0.2227,
+      "f1_weighted": 0.2195,
+      "f1_macro": 0.2216,
+      "cv_accuracy_mean": 0.2318,
+      "cv_accuracy_std": 0.0182,
+      "classification_report": {
+        "DDoS": {
+          "precision": 0.1568627450980392,
+          "recall": 0.1568627450980392,
+          "f1-score": 0.1568627450980392,
+          "support": 51.0
+        },
+        "Malware": {
+          "precision": 0.2127659574468085,
+          "recall": 0.1694915254237288,
+          "f1-score": 0.18867924528301888,
+          "support": 59.0
+        },
+        "Phishing": {
+          "precision": 0.1935483870967742,
+          "recall": 0.2033898305084746,
+          "f1-score": 0.19834710743801653,
+          "support": 59.0
+        },
+        "Ransomware": {
+          "precision": 0.31666666666666665,
+          "recall": 0.37254901960784315,
+          "f1-score": 0.34234234234234234,
+          "support": 51.0
+        },
+        "accuracy": 0.22272727272727272,
+        "macro avg": {
+          "precision": 0.21996093907707215,
+          "recall": 0.22557328015952144,
+          "f1-score": 0.22155786004035427,
+          "support": 220.0
+        },
+        "weighted avg": {
+          "precision": 0.218738846945779,
+          "recall": 0.22272727272727272,
+          "f1-score": 0.21951824668182068,
+          "support": 220.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          8,
+          10,
+          21,
+          12
+        ],
+        [
+          16,
+          10,
+          13,
+          20
+        ],
+        [
+          20,
+          18,
+          12,
+          9
+        ],
+        [
+          7,
+          9,
+          16,
+          19
+        ]
+      ],
+      "labels": [
+        "DDoS",
+        "Malware",
+        "Phishing",
+        "Ransomware"
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.2727,
+      "precision_weighted": 0.2712,
+      "recall_weighted": 0.2727,
+      "f1_weighted": 0.2699,
+      "f1_macro": 0.2713,
+      "cv_accuracy_mean": 0.2345,
+      "cv_accuracy_std": 0.0214,
+      "classification_report": {
+        "DDoS": {
+          "precision": 0.28,
+          "recall": 0.27450980392156865,
+          "f1-score": 0.27722772277227725,
+          "support": 51.0
+        },
+        "Malware": {
+          "precision": 0.25,
+          "recall": 0.1864406779661017,
+          "f1-score": 0.21359223300970873,
+          "support": 59.0
+        },
+        "Phishing": {
+          "precision": 0.2676056338028169,
+          "recall": 0.3220338983050847,
+          "f1-score": 0.2923076923076923,
+          "support": 59.0
+        },
+        "Ransomware": {
+          "precision": 0.2909090909090909,
+          "recall": 0.3137254901960784,
+          "f1-score": 0.3018867924528302,
+          "support": 51.0
+        },
+        "accuracy": 0.2727272727272727,
+        "macro avg": {
+          "precision": 0.27212868117797695,
+          "recall": 0.2741774675972084,
+          "f1-score": 0.2712536101356271,
+          "support": 220.0
+        },
+        "weighted avg": {
+          "precision": 0.27115952741240834,
+          "recall": 0.2727272727272727,
+          "f1-score": 0.2699224357736688,
+          "support": 220.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          14,
+          8,
+          21,
+          8
+        ],
+        [
+          10,
+          11,
+          16,
+          22
+        ],
+        [
+          16,
+          15,
+          19,
+          9
+        ],
+        [
+          10,
+          10,
+          15,
+          16
+        ]
+      ],
+      "labels": [
+        "DDoS",
+        "Malware",
+        "Phishing",
+        "Ransomware"
+      ]
+    },
+    "LinearSVC (Calibrated)": {
+      "accuracy": 0.2773,
+      "precision_weighted": 0.1503,
+      "recall_weighted": 0.2773,
+      "f1_weighted": 0.1947,
+      "f1_macro": 0.1815,
+      "cv_accuracy_mean": 0.2782,
+      "cv_accuracy_std": 0.0142,
+      "classification_report": {
+        "DDoS": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 51.0
+        },
+        "Malware": {
+          "precision": 0.24369747899159663,
+          "recall": 0.4915254237288136,
+          "f1-score": 0.3258426966292135,
+          "support": 59.0
+        },
+        "Phishing": {
+          "precision": 0.31683168316831684,
+          "recall": 0.5423728813559322,
+          "f1-score": 0.4,
+          "support": 59.0
+        },
+        "Ransomware": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 51.0
+        },
+        "accuracy": 0.2772727272727273,
+        "macro avg": {
+          "precision": 0.14013229053997836,
+          "recall": 0.2584745762711864,
+          "f1-score": 0.18146067415730338,
+          "support": 220.0
+        },
+        "weighted avg": {
+          "precision": 0.15032372985197678,
+          "recall": 0.2772727272727273,
+          "f1-score": 0.19465781409601635,
+          "support": 220.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          30,
+          21,
+          0
+        ],
+        [
+          0,
+          29,
+          30,
+          0
+        ],
+        [
+          0,
+          27,
+          32,
+          0
+        ],
+        [
+          0,
+          33,
+          18,
+          0
+        ]
+      ],
+      "labels": [
+        "DDoS",
+        "Malware",
+        "Phishing",
+        "Ransomware"
+      ]
+    }
+  },
+  "best_defense_model": "Random Forest",
+  "defense_mechanism_models": {
+    "Logistic Regression": {
+      "accuracy": 0.1818,
+      "precision_weighted": 0.1818,
+      "recall_weighted": 0.1818,
+      "f1_weighted": 0.1816,
+      "f1_macro": 0.1824,
+      "cv_accuracy_mean": 0.2227,
+      "cv_accuracy_std": 0.0247,
+      "classification_report": {
+        "Increase Web Security": {
+          "precision": 0.16363636363636364,
+          "recall": 0.15517241379310345,
+          "f1-score": 0.1592920353982301,
+          "support": 58.0
+        },
+        "Monitor for Phishing": {
+          "precision": 0.19642857142857142,
+          "recall": 0.21568627450980393,
+          "f1-score": 0.205607476635514,
+          "support": 51.0
+        },
+        "Patch Vulnerability": {
+          "precision": 0.15789473684210525,
+          "recall": 0.16071428571428573,
+          "f1-score": 0.1592920353982301,
+          "support": 56.0
+        },
+        "Quarantine": {
+          "precision": 0.21153846153846154,
+          "recall": 0.2,
+          "f1-score": 0.205607476635514,
+          "support": 55.0
+        },
+        "accuracy": 0.18181818181818182,
+        "macro avg": {
+          "precision": 0.18237453336137546,
+          "recall": 0.18289324350429825,
+          "f1-score": 0.18244975601687205,
+          "support": 220.0
+        },
+        "weighted avg": {
+          "precision": 0.18175221309790685,
+          "recall": 0.18181818181818182,
+          "f1-score": 0.1816076570852851,
+          "support": 220.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          9,
+          14,
+          20,
+          15
+        ],
+        [
+          10,
+          11,
+          17,
+          13
+        ],
+        [
+          16,
+          18,
+          9,
+          13
+        ],
+        [
+          20,
+          13,
+          11,
+          11
+        ]
+      ],
+      "labels": [
+        "Increase Web Security",
+        "Monitor for Phishing",
+        "Patch Vulnerability",
+        "Quarantine"
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.2318,
+      "precision_weighted": 0.2311,
+      "recall_weighted": 0.2318,
+      "f1_weighted": 0.2313,
+      "f1_macro": 0.232,
+      "cv_accuracy_mean": 0.2536,
+      "cv_accuracy_std": 0.0236,
+      "classification_report": {
+        "Increase Web Security": {
+          "precision": 0.23214285714285715,
+          "recall": 0.22413793103448276,
+          "f1-score": 0.22807017543859648,
+          "support": 58.0
+        },
+        "Monitor for Phishing": {
+          "precision": 0.25,
+          "recall": 0.27450980392156865,
+          "f1-score": 0.2616822429906542,
+          "support": 51.0
+        },
+        "Patch Vulnerability": {
+          "precision": 0.20754716981132076,
+          "recall": 0.19642857142857142,
+          "f1-score": 0.2018348623853211,
+          "support": 56.0
+        },
+        "Quarantine": {
+          "precision": 0.23636363636363636,
+          "recall": 0.23636363636363636,
+          "f1-score": 0.23636363636363636,
+          "support": 55.0
+        },
+        "accuracy": 0.2318181818181818,
+        "macro avg": {
+          "precision": 0.23151341582945356,
+          "recall": 0.23285998568706479,
+          "f1-score": 0.23198772929455203,
+          "support": 220.0
+        },
+        "weighted avg": {
+          "precision": 0.23107694192599854,
+          "recall": 0.2318181818181818,
+          "f1-score": 0.2312573493706361,
+          "support": 220.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          13,
+          12,
+          18,
+          15
+        ],
+        [
+          8,
+          14,
+          13,
+          16
+        ],
+        [
+          13,
+          21,
+          11,
+          11
+        ],
+        [
+          22,
+          9,
+          11,
+          13
+        ]
+      ],
+      "labels": [
+        "Increase Web Security",
+        "Monitor for Phishing",
+        "Patch Vulnerability",
+        "Quarantine"
+      ]
+    },
+    "LinearSVC (Calibrated)": {
+      "accuracy": 0.2909,
+      "precision_weighted": 0.3091,
+      "recall_weighted": 0.2909,
+      "f1_weighted": 0.2249,
+      "f1_macro": 0.2193,
+      "cv_accuracy_mean": 0.2382,
+      "cv_accuracy_std": 0.031,
+      "classification_report": {
+        "Increase Web Security": {
+          "precision": 0.2802547770700637,
+          "recall": 0.7586206896551724,
+          "f1-score": 0.40930232558139534,
+          "support": 58.0
+        },
+        "Monitor for Phishing": {
+          "precision": 0.3333333333333333,
+          "recall": 0.0392156862745098,
+          "f1-score": 0.07017543859649122,
+          "support": 51.0
+        },
+        "Patch Vulnerability": {
+          "precision": 0.3181818181818182,
+          "recall": 0.25,
+          "f1-score": 0.28,
+          "support": 56.0
+        },
+        "Quarantine": {
+          "precision": 0.3076923076923077,
+          "recall": 0.07272727272727272,
+          "f1-score": 0.11764705882352941,
+          "support": 55.0
+        },
+        "accuracy": 0.2909090909090909,
+        "macro avg": {
+          "precision": 0.30986555906938074,
+          "recall": 0.28014091216423875,
+          "f1-score": 0.219281205750354,
+          "support": 220.0
+        },
+        "weighted avg": {
+          "precision": 0.3090728900514656,
+          "recall": 0.2909090909090909,
+          "f1-score": 0.22485941130652773,
+          "support": 220.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          44,
+          0,
+          11,
+          3
+        ],
+        [
+          34,
+          2,
+          13,
+          2
+        ],
+        [
+          37,
+          1,
+          14,
+          4
+        ],
+        [
+          42,
+          3,
+          6,
+          4
+        ]
+      ],
+      "labels": [
+        "Increase Web Security",
+        "Monitor for Phishing",
+        "Patch Vulnerability",
+        "Quarantine"
+      ]
+    }
+  },
+  "feature_diagnostics": {
+    "Cleaned Threat Description": {
+      "chi2": 15.813,
+      "p_value": 0.2,
+      "cramers_v": 0.0692
+    },
+    "Keyword Extraction": {
+      "chi2": 5.3824,
+      "p_value": 0.944,
+      "cramers_v": 0.0404
+    },
+    "IOCs (Indicators of Compromise)": {
+      "chi2": 9.0363,
+      "p_value": 0.6998,
+      "cramers_v": 0.0523
+    },
+    "Named Entities (NER)": {
+      "chi2": 13.2046,
+      "p_value": 0.3543,
+      "cramers_v": 0.0633
+    },
+    "Topic Modeling Labels": {
+      "chi2": 5.3935,
+      "p_value": 0.7987,
+      "cramers_v": 0.0404
+    },
+    "Attack Vector": {
+      "chi2": 6.1219,
+      "p_value": 0.4097,
+      "cramers_v": 0.0528
+    },
+    "Threat Actor": {
+      "chi2": 8.2747,
+      "p_value": 0.5067,
+      "cramers_v": 0.0501
+    },
+    "Geographical Location": {
+      "chi2": 8.0002,
+      "p_value": 0.7851,
+      "cramers_v": 0.0492
+    },
+    "Severity Score": {
+      "chi2": 5.6812,
+      "p_value": 0.9313,
+      "cramers_v": 0.0415
+    }
+  }
+}
